@@ -75,7 +75,7 @@ MyExpenseTracker helps users track income and expenses, monitor category-wise sp
 
 ### Clone and Run
 1. Clone the repository:
-   git clone [https://github.com/<your-username>/MyExpenseTracker.git](https://github.com/Ashish-1020/FinanceManagerApp)
+   git clone [https://github.com/Ashish-1020/FinanceManagerApp.git](https://github.com/Ashish-1020/FinanceManagerApp)
 2. Open the project in Android Studio.
 3. Let Gradle sync complete.
 4. Run the app on emulator or physical Android device.
